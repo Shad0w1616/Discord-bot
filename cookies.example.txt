@@ -1,0 +1,2 @@
+# Netscape HTTP Cookie File
+# Empty demo fixture. This file contains no cookies.
